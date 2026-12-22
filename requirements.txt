@@ -45,7 +45,7 @@ django-tastypie==0.13.3
 docutils==0.12
 chardet==2.3.0
 psycopg2==2.6.1
-gunicorn==19.5.0
+gunicorn==22.0.0
 django-storages==1.4.1
 python-memcached==1.57
 Whoosh==2.7.4
